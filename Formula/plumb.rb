@@ -1,28 +1,28 @@
 class Plumb < Formula
   desc "Keep mobile UI code true to a Figma design"
   homepage "https://github.com/OneXeor-Dev/plumb"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.4.0/plumb_0.4.0_darwin_arm64.tar.gz"
-      sha256 "a22dc0e4b7a82b168c08a43f622881e5ed8c5478988474f6aee5948478e70f57"
+      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.5.0/plumb_0.5.0_darwin_arm64.tar.gz"
+      sha256 "a20d09a6d83b504b4c30381b96c68ebac280440b85765c51fee7fd31918b87c1"
     end
     on_intel do
-      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.4.0/plumb_0.4.0_darwin_amd64.tar.gz"
-      sha256 "a7841c75fe5308e366cacba22a3ee8a825f0f1b8a6572ea5f861023a856fd4e1"
+      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.5.0/plumb_0.5.0_darwin_amd64.tar.gz"
+      sha256 "b5f779235f150c930f16e414978b3b9601cf6fee1494f94a25d5274e7eb0aaa0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.4.0/plumb_0.4.0_linux_arm64.tar.gz"
-      sha256 "c6654dbf192852b6793bcd78f4f58319d03acbdbaafdf6bccc8bb283f66ca334"
+      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.5.0/plumb_0.5.0_linux_arm64.tar.gz"
+      sha256 "aa37aba9ccb0c93f0d6a4f4c9685fe33404a5697afb7810fe8e2258ad71ea5cb"
     end
     on_intel do
-      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.4.0/plumb_0.4.0_linux_amd64.tar.gz"
-      sha256 "4ce810dd9ae6e863759bc457f7b5c5aba67be549a9dda4887dc7038bd80984f3"
+      url "https://github.com/OneXeor-Dev/plumb/releases/download/v0.5.0/plumb_0.5.0_linux_amd64.tar.gz"
+      sha256 "ce733be4cc6140f74c57513a41419bc01761ed4e8a5ed9104a77aae0e29aeea8"
     end
   end
 
